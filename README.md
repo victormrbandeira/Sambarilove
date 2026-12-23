@@ -12,10 +12,10 @@ Versão 0.3.0 · Cliente não oficial para o WhatsApp Web, sem vínculo com o Wh
 
 | Sistema | Arquivo |
 | --- | --- |
-| Fedora e Bazzite | `sambarilove-0.3.0-1.noarch.rpm` |
-| Debian e Ubuntu | `sambarilove_0.3.0-1_all.deb` |
-| Arch e derivados | `sambarilove-0.3.0-1-any.pkg.tar.zst` |
-| FreeBSD | `sambarilove-0.3.0.pkg` |
+| Fedora e Bazzite | `sambarilove-0.3.1-1.noarch.rpm` |
+| Debian e Ubuntu | `sambarilove_0.3.1-1_all.deb` |
+| Arch e derivados | `sambarilove-0.3.1-1-any.pkg.tar.zst` |
+| FreeBSD | `sambarilove-0.3.1.pkg` |
 
 Você precisa de acesso de administrador, internet e um celular com WhatsApp. Abra o terminal na pasta onde o arquivo foi salvo, por exemplo com `cd ~/Downloads`.
 
@@ -26,7 +26,7 @@ Os pacotes não são assinados e ainda não foram testados em execução. Instal
 Instale o pacote. O `dnf` baixa as dependências:
 
 ```bash
-sudo dnf install ./sambarilove-0.3.0-1.noarch.rpm
+sudo dnf install ./sambarilove-0.3.1-1.noarch.rpm
 ```
 
 Para conferir a instalação:
@@ -48,7 +48,7 @@ O Bazzite é um sistema imutável, por isso o pacote é adicionado em camada com
 Instalação nova:
 
 ```bash
-sudo rpm-ostree install ./sambarilove-0.3.0-1.noarch.rpm
+sudo rpm-ostree install ./sambarilove-0.3.1-1.noarch.rpm
 systemctl reboot
 ```
 
@@ -73,7 +73,7 @@ Requer Debian 13 ou Ubuntu 24.04 em diante, por causa do GTK 4.10 e do WebKitGTK
 
 ```bash
 sudo apt update
-sudo apt install ./sambarilove_0.3.0-1_all.deb
+sudo apt install ./sambarilove_0.3.1-1_all.deb
 ```
 
 O `./` é obrigatório: sem ele, o `apt` procura o pacote nos repositórios.
@@ -91,7 +91,7 @@ Vale para Arch, CachyOS e outros derivados. Atualize o sistema antes, para evita
 
 ```bash
 sudo pacman -Syu
-sudo pacman -U ./sambarilove-0.3.0-1-any.pkg.tar.zst
+sudo pacman -U ./sambarilove-0.3.1-1-any.pkg.tar.zst
 ```
 
 Para conferir e para remover:
